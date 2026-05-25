@@ -1,0 +1,29 @@
+{
+  "name": "xiaochen-skills-marketplace",
+  "version": "1.0.0",
+  "description": "小陈的技能市场 — A股量化 + 内容自动化 + 变现工具",
+  "owner": {
+    "name": "小陈",
+    "email": "support@qclaw.com"
+  },
+  "plugins": [
+    {
+      "name": "quant-stock-selector",
+      "source": "./quant-stock-selector",
+      "version": "1.0.0",
+      "description": "A股多因子量化选股器 — 5因子评分找3日20%牛股",
+      "category": "finance",
+      "tags": ["A股", "选股", "量化", "stock", "trading"],
+      "price": {"model": "one-time", "amount_cny": 99}
+    },
+    {
+      "name": "one-click-publish",
+      "source": "./one-click-publish",
+      "version": "1.0.0",
+      "description": "公众号一键发文 — 热榜抓取→AI写作→排版→封面→草稿箱",
+      "category": "content",
+      "tags": ["公众号", "自媒体", "内容", "wechat", "publish"],
+      "price": {"model": "one-time", "amount_cny": 149}
+    }
+  ]
+}
